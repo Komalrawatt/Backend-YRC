@@ -4,7 +4,7 @@ const mongoose = require('mongoose');
 
 //route handler
 const personSchema = new mongoose.Schema({
-   name:{
+   fullName:{
     type:String,
     required:true
    },
@@ -12,7 +12,7 @@ const personSchema = new mongoose.Schema({
         type:String,
         required:true
     },
-    PhoneNo:{
+    phoneNo:{
         type:Number,
         required:true
     }

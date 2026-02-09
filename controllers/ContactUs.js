@@ -2,14 +2,14 @@ const mongoose= require("mongoose")
 const ContactUs= require("../models/person")
 exports.createContact= async(req, res)=>{
     try{
-        const {name, address, PhoneNo, message} = req.body;
-        if(!name || !address || !PhoneNo || !message){
+        const {fullName, address, phoneNo, message} = req.body;
+        if(!fullName || !address || !phoneNo || !message){
             return res.status(400).json({
                 error: "All fields are required",
             })
         }
         const contact = new ContactUs({
-            name, address, PhoneNo, message
+            fullName, address, phoneNo, message
         });
 
         const savedContact = await contact.save();

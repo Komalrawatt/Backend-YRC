@@ -2,16 +2,16 @@ const mongoose= require("mongoose")
 const volunteer= require("../models/volunteer")
 exports.createVolunteer= async(req, res)=>{
     try{
-        const {name, rollno, phoneNo, course, batch, message} = req.body;
+        const {fullName, rollNo, phone, course, batch, college, address} = req.body;
         console.log("chla code");
         
-        if(!name || !rollno || !phoneNo || !course || !batch || !message){
+        if(!fullName || !rollNo || !phone || !course || !batch || !address || !college){
             return res.status(400).json({
                 error: "All fields are required",
             })
         }
         const newVolunteer = new volunteer({
-            name, rollno, phoneNo, course, batch, message
+            fullName, rollNo, phone, course, batch, college, address
         });
         console.log(newVolunteer);
         

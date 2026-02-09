@@ -4,16 +4,16 @@ const mongoose = require('mongoose');
 
 //route handler
 const volunteerSchema = new mongoose.Schema({
-   name:{
+   fullName:{
     type:String,
     required:true
    },
-    rollno:{
+    rollNo:{
         type:String,
         required:true,
         
     },
-    phoneNo:{
+    phone:{
         type:Number,
         required:true
     }
@@ -26,7 +26,11 @@ const volunteerSchema = new mongoose.Schema({
         type: String,   
         required:true
     },
-    message:{
+    college:{
+        type: String,   
+        required:true
+    },
+    address:{
         type: String,
         required:true
     }
