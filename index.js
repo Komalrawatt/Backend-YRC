@@ -1,9 +1,11 @@
 require("dotenv").config();
 const express = require('express')
+const cors= require("cors")
 const app = express();
 const volunteerRoutes = require("./routes/Volunteer")
 const contactRoutes = require("./routes/Contact")
 const connectWithDb= require("./config/database")
+app.use(cors())
 
 app.use(express.json())
 app.use("/api/v1", volunteerRoutes);
