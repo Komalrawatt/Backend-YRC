@@ -15,7 +15,7 @@ exports.createContact= async(req, res)=>{
         const savedContact = await contact.save();
         if(savedContact){  
             return res.status(201).json({
-                message: "Contact created successfully",
+                message: "Thank you for contacting us. We will get back to you soon.",
                 contact: savedContact
             })  
         }

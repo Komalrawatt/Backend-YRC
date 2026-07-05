@@ -18,7 +18,7 @@ exports.createVolunteer= async(req, res)=>{
         const savedVolunteer = await newVolunteer.save();
         if(savedVolunteer){  
             return res.status(201).json({
-                message: "Volunteer created successfully",
+                message: "Your registration as a volunteer has been successfully submitted. We will contact you soon.",
                 volunteer: savedVolunteer
             })  
         }
